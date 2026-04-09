@@ -1,0 +1,18 @@
+
+Lib/
+Scripts/
+pyvenv.cfg
+Include/
+
+__pycache__/
+*.pyc
+*.pyo
+
+.vscode/
+.idea/
+*.swp
+
+*.egg-info/
+dist/
+build/
+"@ | Set-Content -Path .gitignore -Encoding UTF8
